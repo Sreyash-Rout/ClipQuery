@@ -1,0 +1,104 @@
+[
+  {
+    "title": "End To End Multimodal LLMOPS Project Azure Deployment With Observability And Orchestration Engine",
+    "url": "https://www.youtube.com/watch?v=I3CWFDgqvq8",
+    "video_id": "I3CWFDgqvq8",
+    "description": "This project establishes an automated Video Compliance QA Pipeline orchestrated by LangGraph, designed to audit content against regulatory standards using a RAG architecture. We leverage Azure..."
+  },
+  {
+    "title": "IS Oracle AI Database 26AI Vector Search Better Than Pinecone/Qdrant",
+    "url": "https://www.youtube.com/watch?v=76viwqWKaGw",
+    "video_id": "76viwqWKaGw",
+    "description": "Oracle 26AI is a converged database where vectors, relational data, JSON, spatial, and graph workloads run together with full SQL and ACID guarantees—unlike Pinecone or Qdrant, which require..."
+  },
+  {
+    "title": "Industry ready AI projects With Deployment",
+    "url": "https://www.youtube.com/watch?v=IdX-4Se0F-Q",
+    "video_id": "IdX-4Se0F-Q",
+    "description": "🚨 NOW LIVE | INDUSTRY-READY PROJECTS 🚨\nhttps://www.krishnaik.in/projects\nOur Production-Grade, Industry-Ready Projects Product is officially LIVE 🔥\n\nNo toy datasets.\nNo notebook-only..."
+  },
+  {
+    "title": "3 Best Paths To Learn AI In 2026",
+    "url": "https://www.youtube.com/watch?v=Jtjs3jfs6kE",
+    "video_id": "Jtjs3jfs6kE",
+    "description": "Visit https://www.krishnaik.in/liveclasses to follow any path\n\nLast week to enroll in our 2.0 Ultimate Data Science With Generative AI Bootcamp. After this we are closing the enrollments.\nIn..."
+  },
+  {
+    "title": "Building Deep Agents Tutorial With Langchain- Part 1",
+    "url": "https://www.youtube.com/watch?v=qCyMMGKctuI",
+    "video_id": "qCyMMGKctuI",
+    "description": "code link: https://drive.google.com/file/d/1SVjvgqvKfF-FPAIqpEZdKMQLhe13NLFD/view?usp=sharing\n\nBuild agents that can plan, use subagents, and leverage file systems for complex tasks\n\ndeepagents..."
+  },
+  {
+    "title": "What  are we Going To Learn In 2026",
+    "url": "https://www.youtube.com/watch?v=J0VkYgzAv9E",
+    "video_id": "J0VkYgzAv9E",
+    "description": "Welcoming 2026 with the Best Data Science Bootcamp. Anyone who is planning to get started in AI in 2026 should definitely join this. This will be an extensive 1 year Bootcamp where we cover..."
+  },
+  {
+    "title": "AI-Powered Database Schema Design",
+    "url": "https://www.youtube.com/watch?v=9luadpdoF-g",
+    "video_id": "9luadpdoF-g",
+    "description": "https://tsdb.co/KrishN-pgaiguide \nAI-optimized PostgreSQL expertise for coding assistants\n\npg-aiguide helps AI coding tools write dramatically better PostgreSQL code. It provides:\n\nSemantic..."
+  },
+  {
+    "title": "Updated Langchain Version V1 Crash Course- Build Autonomous Agents",
+    "url": "https://www.youtube.com/watch?v=vzJOAnwIokM",
+    "video_id": "vzJOAnwIokM",
+    "description": "LangChain is an open source framework with a pre-built agent architecture and integrations for any model or tool — so you can build agents that adapt as fast as the ecosystem evolves\n\nLangChain..."
+  },
+  {
+    "title": "How To Approach Python With Vibe Coding In 2026",
+    "url": "https://www.youtube.com/watch?v=qpf_qKMqcUc",
+    "video_id": "qpf_qKMqcUc",
+    "description": "Pythopn 2026 playlist: https://www.youtube.com/playlist?list=PLZoTAELRMXVM62BnrED5aQdPpVGuSKdT4\nSuper excited to announce our new 2.0 Ultimate Data Science And Gen AI Bootcamp from Jan 11th..."
+  },
+  {
+    "title": "Build Advanced Retrieval-Augmented Generation (RAG) with MongoDB Vector Search",
+    "url": "https://www.youtube.com/watch?v=FepDo-0DrSo",
+    "video_id": "FepDo-0DrSo",
+    "description": "Check out MongoDB here:-https://fandf.co/4p8dzgc\nAI depends on fluid, instantly accessible data, not fragmented silos. Consolidate structured and unstructured data—text, video, audio, time..."
+  },
+  {
+    "title": "Best For Beginners-2.0 Ultimate Data Science & GenAI Bootcamp Announcement",
+    "url": "https://www.youtube.com/watch?v=EiMxDjzM_4A",
+    "video_id": "EiMxDjzM_4A",
+    "description": "IF you are gettting started with AI. This is the best batch to start with\nhttps://www.krishnaik.in/liveclass2/datascience?id=8\nReach out to Krish Naik's counselling team on 📞 +919111533440..."
+  },
+  {
+    "title": "Agentic AI Bootcamp With No Code Tools n8n Udemy Course Announcement",
+    "url": "https://www.youtube.com/watch?v=l5GLvMlfIyg",
+    "video_id": "l5GLvMlfIyg",
+    "description": "https://www.udemy.com/course/complete-ai-automation-and-agentic-ai-bootcamp-with-n8n/?couponCode=NOVEMBER03\nAI automation and Agentic AI are redefining how modern businesses operate. With the..."
+  },
+  {
+    "title": "Google Antigravity IDE- The Best Agentic Next Gen IDE",
+    "url": "https://www.youtube.com/watch?v=6H5gQXzN6vQ",
+    "video_id": "6H5gQXzN6vQ",
+    "description": "Check out Google Antrigravity\nGoogle Antigravity's Editor view offers tab autocompletion, natural language code commands, and a configurable, and context-aware configurable agent.\nhttps://antigravi..."
+  },
+  {
+    "title": "What Are Deep Agents? Shallow Agents Vs Deep Agents",
+    "url": "https://www.youtube.com/watch?v=NHuA3qArV-g",
+    "video_id": "NHuA3qArV-g",
+    "description": "Deep agents represent an evolution beyond simple agentic systems that just loop through LLM calls and tool usage. While the basic agent architecture of an langchain LLM calling tools in a loop..."
+  },
+  {
+    "title": "Are You Learning From The Right Mentors?",
+    "url": "https://www.youtube.com/watch?v=yqBEZZZiUwQ",
+    "video_id": "yqBEZZZiUwQ",
+    "description": "Learn From the Right Mentors."
+  },
+  {
+    "title": "Stop Fighting with Kubernetes! Scale Python to 1000s of Machines with Coiled ",
+    "url": "https://www.youtube.com/watch?v=jVMdPY7krAE",
+    "video_id": "jVMdPY7krAE",
+    "description": "Checkout coiled here\nhttps://fandf.co/4nEySVl\n\nIt's a lightweight cloud compute platform built specifically for Python data engineers and data scientists.\nHere's what makes it special:\n1. No..."
+  },
+  {
+    "title": "Now Running MCP Server Is Easy With Docker MCP Toolkit",
+    "url": "https://www.youtube.com/watch?v=Y5p57s7DL08",
+    "video_id": "Y5p57s7DL08",
+    "description": "Explore the MCP catalog here: https://hub.docker.com/mcp\n\nTry it for FREE on Docker Desktop: https://hub.docker.com/open-desktop?url=https://open.docker.com/dashboard/mcp"
+  }
+]

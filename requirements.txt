@@ -1,0 +1,30 @@
+# Core RAG framework
+langchain>=0.1.16
+langchain-community>=0.0.32
+
+# Vector database
+chromadb>=0.4.24
+
+# Local LLM + embeddings
+ollama>=0.1.7
+
+# YouTube video & transcript extraction
+yt-dlp>=2024.1.5
+youtube-transcript-api>=0.6.2
+
+# Text processing
+sentence-transformers>=2.6.1
+
+# Utilities
+tqdm>=4.66.1
+python-dotenv>=1.0.1
+
+# Fine-tuning (optional – install only if training)
+transformers>=4.38.2
+accelerate>=0.27.2
+peft>=0.10.0
+bitsandbytes>=0.42.0
+datasets>=2.18.0
+
+
+ffmpeg-python
